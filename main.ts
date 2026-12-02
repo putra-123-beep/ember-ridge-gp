@@ -1,3 +1,10 @@
+// EMBER RIDGE GP — hand-in entrypoint for our racing game entry.
+// This script gathers the finished game and its screenshots and packs
+// them into one submission folder: it copies game/ and screenshots/
+// next to the output, then writes dossier.json through the vendored
+// buildDossier helper. The output is fully deterministic — the same
+// inputs always produce the same dossier, so a re-run is a clean check.
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
