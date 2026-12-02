@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ridge GP</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100c; }
+  body { display: flex; flex-direction: column; align-items: center; }
+  canvas { display: block; max-width: 100%; height: auto; background: #8a6b46; }
+  #status { color: #ddd; font: 14px sans-serif; padding: 8px; }
+  #selftest { color: #eee; font: 14px monospace; white-space: pre; padding: 8px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<p id="status" aria-live="polite">Ember Ridge GP — press Enter to race.</p>
+<pre id="selftest"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
